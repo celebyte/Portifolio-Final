@@ -4,7 +4,7 @@ Projeto final da disciplina de Desenvolvimento Web: um portfólio pessoal respon
 
 ## Link do GitHub Pages
 
-- **Site publicado:** https://celebyte.github.io/dev-web-2026/AnaCele/Projeto%20Final/
+- **Site publicado:** [https://celebyte.github.io/dev-web-2026/AnaCele/Projeto%20Final/](https://celebyte.github.io/Portifolio-Final/)
 
 ## Descrição do Projeto
 
